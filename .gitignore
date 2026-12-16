@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.pt
+*.onnx
+*.ckpt
+*.npz
+*.pkl
+*.bvh
+*.fbx
+data/
+motions/
+logs/
+wandb/
+assets/results_regenerated.png
