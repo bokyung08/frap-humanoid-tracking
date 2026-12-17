@@ -1,0 +1,28 @@
+{
+  "id": "A__fight1_subject2",
+  "scope": "A",
+  "clip": "fight1_subject2",
+  "training_seed": 1,
+  "start_s": 5.0,
+  "end_s": 18.8,
+  "duration_s": 13.8,
+  "posthoc_selected": true,
+  "initial_five_seconds_excluded": true,
+  "coordinate_rules": "World positions unchanged; pelvis alignment removes translation only; same opacity for all three colors.",
+  "recording_type": "Saved noisy benchmark, rollout 0",
+  "sources": [
+    {
+      "method": "Baseline",
+      "training_seed": 1,
+      "source_sha256": "57b7edf733d5bdcbff112ca8042e76aff9f391febf565a8027216ce44814c5dd",
+      "checkpoint_sha256": "1e1a10a88bb1d61d69c3b782a0d4844493458cbb158f3d4bab1a399cf8c7ba16"
+    },
+    {
+      "method": "FRAP",
+      "training_seed": 1,
+      "source_sha256": "d208d03ce992f93bc4db641ed238f9010c65bf371ece549e32bb661a38500b3d",
+      "checkpoint_sha256": "d3677d32858fc592835769d925521811a11058c60fb6cc6e648a50fc24c0b4ba"
+    }
+  ],
+  "original_selection_sha256": "2a637bff195c00c14b723955bb564d23ff0d08c3b84ad003a5b71548bdc5ecda"
+}

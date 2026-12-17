@@ -1,0 +1,28 @@
+{
+  "id": "A__dance1_subject1",
+  "scope": "A",
+  "clip": "dance1_subject1",
+  "training_seed": 1,
+  "start_s": 30.5,
+  "end_s": 45.5,
+  "duration_s": 15,
+  "posthoc_selected": true,
+  "initial_five_seconds_excluded": true,
+  "coordinate_rules": "World positions unchanged; pelvis alignment removes translation only; same opacity for all three colors.",
+  "recording_type": "Saved noisy benchmark, rollout 0",
+  "sources": [
+    {
+      "method": "Baseline",
+      "training_seed": 1,
+      "source_sha256": "3c365f3602cb53b4eeed3fcdc64c0cf1290e96d9c02924a2f357a427a50d50cf",
+      "checkpoint_sha256": "1e1a10a88bb1d61d69c3b782a0d4844493458cbb158f3d4bab1a399cf8c7ba16"
+    },
+    {
+      "method": "FRAP",
+      "training_seed": 1,
+      "source_sha256": "9602956a7d5d8f341eb3ec6f3cdc85e59b1729d818858c30adc9337d2d935308",
+      "checkpoint_sha256": "d3677d32858fc592835769d925521811a11058c60fb6cc6e648a50fc24c0b4ba"
+    }
+  ],
+  "original_selection_sha256": "6738864280de1121b9e6494fb66d02e502af96c3b3f54e55497d0fb301b94ca4"
+}

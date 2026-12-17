@@ -1,0 +1,302 @@
+[
+  {
+    "id": "A__dance1_subject1",
+    "scope": "A",
+    "clip": "dance1_subject1",
+    "label": "Dance",
+    "start_s": 30.5,
+    "end_s": 45.5,
+    "duration_s": 15,
+    "name": "춤",
+    "training_seed": 1,
+    "videos": {
+      "comparison": "active/renders/A__dance1_subject1/comparison.mp4",
+      "separate": "active/renders/A__dance1_subject1/separate.mp4",
+      "overlay_world": "active/renders/A__dance1_subject1/overlay_world.mp4",
+      "overlay_pelvis": "active/renders/A__dance1_subject1/overlay_pelvis.mp4"
+    },
+    "poster": "active/renders/A__dance1_subject1/comparison_01760.png",
+    "gif": "active/assets/A__dance1_subject1.gif",
+    "closeups": {
+      "hand": "active/assets/A__dance1_subject1_hand_closeup.png",
+      "foot": "active/assets/A__dance1_subject1_foot_closeup.png"
+    },
+    "selection": "provenance/A__dance1_subject1.json",
+    "full_video": null
+  },
+  {
+    "id": "A__fight1_subject2",
+    "scope": "A",
+    "clip": "fight1_subject2",
+    "label": "Fight",
+    "start_s": 5.0,
+    "end_s": 18.8,
+    "duration_s": 13.8,
+    "name": "격투",
+    "training_seed": 1,
+    "videos": {
+      "comparison": "active/renders/A__fight1_subject2/comparison.mp4",
+      "separate": "active/renders/A__fight1_subject2/separate.mp4",
+      "overlay_world": "active/renders/A__fight1_subject2/overlay_world.mp4",
+      "overlay_pelvis": "active/renders/A__fight1_subject2/overlay_pelvis.mp4"
+    },
+    "poster": "active/renders/A__fight1_subject2/comparison_00618.png",
+    "gif": "active/assets/A__fight1_subject2.gif",
+    "closeups": {
+      "hand": "active/assets/A__fight1_subject2_hand_closeup.png",
+      "foot": "active/assets/A__fight1_subject2_foot_closeup.png"
+    },
+    "selection": "provenance/A__fight1_subject2.json",
+    "full_video": null
+  },
+  {
+    "id": "A__jumps1_subject1",
+    "scope": "A",
+    "clip": "jumps1_subject1",
+    "label": "Jump",
+    "start_s": 66.2,
+    "end_s": 81.2,
+    "duration_s": 15.0,
+    "name": "점프",
+    "training_seed": 1,
+    "videos": {
+      "comparison": "active/renders/A__jumps1_subject1/comparison.mp4",
+      "separate": "active/renders/A__jumps1_subject1/separate.mp4",
+      "overlay_world": "active/renders/A__jumps1_subject1/overlay_world.mp4",
+      "overlay_pelvis": "active/renders/A__jumps1_subject1/overlay_pelvis.mp4"
+    },
+    "poster": "active/renders/A__jumps1_subject1/comparison_03773.png",
+    "gif": "active/assets/A__jumps1_subject1.gif",
+    "closeups": {
+      "hand": "active/assets/A__jumps1_subject1_hand_closeup.png",
+      "foot": "active/assets/A__jumps1_subject1_foot_closeup.png"
+    },
+    "selection": "provenance/A__jumps1_subject1.json",
+    "full_video": null
+  },
+  {
+    "id": "A__run1_subject2",
+    "scope": "A",
+    "clip": "run1_subject2",
+    "label": "Running",
+    "start_s": 5.0,
+    "end_s": 20.0,
+    "duration_s": 15.0,
+    "name": "달리기",
+    "training_seed": 1,
+    "videos": {
+      "comparison": "active/renders/A__run1_subject2/comparison.mp4",
+      "separate": "active/renders/A__run1_subject2/separate.mp4",
+      "overlay_world": "active/renders/A__run1_subject2/overlay_world.mp4",
+      "overlay_pelvis": "active/renders/A__run1_subject2/overlay_pelvis.mp4"
+    },
+    "poster": "active/renders/A__run1_subject2/comparison_00271.png",
+    "gif": "active/assets/A__run1_subject2.gif",
+    "closeups": {
+      "hand": "active/assets/A__run1_subject2_hand_closeup.png",
+      "foot": "active/assets/A__run1_subject2_foot_closeup.png"
+    },
+    "selection": "provenance/A__run1_subject2.json",
+    "full_video": null
+  },
+  {
+    "id": "A__sprint1_subject2",
+    "scope": "A",
+    "clip": "sprint1_subject2",
+    "label": "Sprint",
+    "start_s": 48.6,
+    "end_s": 63.6,
+    "duration_s": 15.0,
+    "name": "전력질주",
+    "training_seed": 1,
+    "videos": {
+      "comparison": "active/renders/A__sprint1_subject2/comparison.mp4",
+      "separate": "active/renders/A__sprint1_subject2/separate.mp4",
+      "overlay_world": "active/renders/A__sprint1_subject2/overlay_world.mp4",
+      "overlay_pelvis": "active/renders/A__sprint1_subject2/overlay_pelvis.mp4"
+    },
+    "poster": "active/renders/A__sprint1_subject2/comparison_02894.png",
+    "gif": "active/assets/A__sprint1_subject2.gif",
+    "closeups": {
+      "hand": "active/assets/A__sprint1_subject2_hand_closeup.png",
+      "foot": "active/assets/A__sprint1_subject2_foot_closeup.png"
+    },
+    "selection": "provenance/A__sprint1_subject2.json",
+    "full_video": null
+  },
+  {
+    "id": "A__walk1_subject1",
+    "scope": "A",
+    "clip": "walk1_subject1",
+    "label": "Walking",
+    "start_s": 130.1,
+    "end_s": 145.1,
+    "duration_s": 15.0,
+    "name": "걷기",
+    "training_seed": 1,
+    "videos": {
+      "comparison": "active/renders/A__walk1_subject1/comparison.mp4",
+      "separate": "active/renders/A__walk1_subject1/separate.mp4",
+      "overlay_world": "active/renders/A__walk1_subject1/overlay_world.mp4",
+      "overlay_pelvis": "active/renders/A__walk1_subject1/overlay_pelvis.mp4"
+    },
+    "poster": "active/renders/A__walk1_subject1/comparison_06717.png",
+    "gif": "active/assets/A__walk1_subject1.gif",
+    "closeups": {
+      "hand": "active/assets/A__walk1_subject1_hand_closeup.png",
+      "foot": "active/assets/A__walk1_subject1_foot_closeup.png"
+    },
+    "selection": "provenance/A__walk1_subject1.json",
+    "full_video": null
+  },
+  {
+    "id": "B__dance1_subject1",
+    "scope": "B",
+    "clip": "dance1_subject1",
+    "label": "Dance",
+    "start_s": 6.5,
+    "end_s": 21.5,
+    "duration_s": 15.0,
+    "name": "춤",
+    "training_seed": 1,
+    "videos": {
+      "comparison": "active/renders/B__dance1_subject1/comparison.mp4",
+      "separate": "active/renders/B__dance1_subject1/separate.mp4",
+      "overlay_world": "active/renders/B__dance1_subject1/overlay_world.mp4",
+      "overlay_pelvis": "active/renders/B__dance1_subject1/overlay_pelvis.mp4"
+    },
+    "poster": "active/renders/B__dance1_subject1/comparison_01073.png",
+    "gif": "active/assets/B__dance1_subject1.gif",
+    "closeups": {
+      "hand": "active/assets/B__dance1_subject1_hand_closeup.png",
+      "foot": "active/assets/B__dance1_subject1_foot_closeup.png"
+    },
+    "selection": "provenance/B__dance1_subject1.json",
+    "full_video": "individual/renders/dance1_subject1/comparison.mp4"
+  },
+  {
+    "id": "B__fight1_subject2",
+    "scope": "B",
+    "clip": "fight1_subject2",
+    "label": "Fight",
+    "start_s": 5.0,
+    "end_s": 20.0,
+    "duration_s": 15.0,
+    "name": "격투",
+    "training_seed": 1,
+    "videos": {
+      "comparison": "active/renders/B__fight1_subject2/comparison.mp4",
+      "separate": "active/renders/B__fight1_subject2/separate.mp4",
+      "overlay_world": "active/renders/B__fight1_subject2/overlay_world.mp4",
+      "overlay_pelvis": "active/renders/B__fight1_subject2/overlay_pelvis.mp4"
+    },
+    "poster": "active/renders/B__fight1_subject2/comparison_00806.png",
+    "gif": "active/assets/B__fight1_subject2.gif",
+    "closeups": {
+      "hand": "active/assets/B__fight1_subject2_hand_closeup.png",
+      "foot": "active/assets/B__fight1_subject2_foot_closeup.png"
+    },
+    "selection": "provenance/B__fight1_subject2.json",
+    "full_video": "individual/renders/fight1_subject2/comparison.mp4"
+  },
+  {
+    "id": "B__jumps1_subject1",
+    "scope": "B",
+    "clip": "jumps1_subject1",
+    "label": "Jump",
+    "start_s": 15.0,
+    "end_s": 30.0,
+    "duration_s": 15.0,
+    "name": "점프",
+    "training_seed": 1,
+    "videos": {
+      "comparison": "active/renders/B__jumps1_subject1/comparison.mp4",
+      "separate": "active/renders/B__jumps1_subject1/separate.mp4",
+      "overlay_world": "active/renders/B__jumps1_subject1/overlay_world.mp4",
+      "overlay_pelvis": "active/renders/B__jumps1_subject1/overlay_pelvis.mp4"
+    },
+    "poster": "active/renders/B__jumps1_subject1/comparison_01358.png",
+    "gif": "active/assets/B__jumps1_subject1.gif",
+    "closeups": {
+      "hand": "active/assets/B__jumps1_subject1_hand_closeup.png",
+      "foot": "active/assets/B__jumps1_subject1_foot_closeup.png"
+    },
+    "selection": "provenance/B__jumps1_subject1.json",
+    "full_video": "individual/renders/jumps1_subject1/comparison.mp4"
+  },
+  {
+    "id": "B__run1_subject2",
+    "scope": "B",
+    "clip": "run1_subject2",
+    "label": "Running",
+    "start_s": 15.0,
+    "end_s": 30.0,
+    "duration_s": 15.0,
+    "name": "달리기",
+    "training_seed": 1,
+    "videos": {
+      "comparison": "active/renders/B__run1_subject2/comparison.mp4",
+      "separate": "active/renders/B__run1_subject2/separate.mp4",
+      "overlay_world": "active/renders/B__run1_subject2/overlay_world.mp4",
+      "overlay_pelvis": "active/renders/B__run1_subject2/overlay_pelvis.mp4"
+    },
+    "poster": "active/renders/B__run1_subject2/comparison_01245.png",
+    "gif": "active/assets/B__run1_subject2.gif",
+    "closeups": {
+      "hand": "active/assets/B__run1_subject2_hand_closeup.png",
+      "foot": "active/assets/B__run1_subject2_foot_closeup.png"
+    },
+    "selection": "provenance/B__run1_subject2.json",
+    "full_video": "individual/renders/run1_subject2/comparison.mp4"
+  },
+  {
+    "id": "B__sprint1_subject2",
+    "scope": "B",
+    "clip": "sprint1_subject2",
+    "label": "Sprint",
+    "start_s": 5.1000000000000005,
+    "end_s": 20.1,
+    "duration_s": 15.0,
+    "name": "전력질주",
+    "training_seed": 1,
+    "videos": {
+      "comparison": "active/renders/B__sprint1_subject2/comparison.mp4",
+      "separate": "active/renders/B__sprint1_subject2/separate.mp4",
+      "overlay_world": "active/renders/B__sprint1_subject2/overlay_world.mp4",
+      "overlay_pelvis": "active/renders/B__sprint1_subject2/overlay_pelvis.mp4"
+    },
+    "poster": "active/renders/B__sprint1_subject2/comparison_00310.png",
+    "gif": "active/assets/B__sprint1_subject2.gif",
+    "closeups": {
+      "hand": "active/assets/B__sprint1_subject2_hand_closeup.png",
+      "foot": "active/assets/B__sprint1_subject2_foot_closeup.png"
+    },
+    "selection": "provenance/B__sprint1_subject2.json",
+    "full_video": "individual/renders/sprint1_subject2/comparison.mp4"
+  },
+  {
+    "id": "B__walk1_subject1",
+    "scope": "B",
+    "clip": "walk1_subject1",
+    "label": "Walking",
+    "start_s": 5.0,
+    "end_s": 20.0,
+    "duration_s": 15.0,
+    "name": "걷기",
+    "training_seed": 1,
+    "videos": {
+      "comparison": "active/renders/B__walk1_subject1/comparison.mp4",
+      "separate": "active/renders/B__walk1_subject1/separate.mp4",
+      "overlay_world": "active/renders/B__walk1_subject1/overlay_world.mp4",
+      "overlay_pelvis": "active/renders/B__walk1_subject1/overlay_pelvis.mp4"
+    },
+    "poster": "active/renders/B__walk1_subject1/comparison_00261.png",
+    "gif": "active/assets/B__walk1_subject1.gif",
+    "closeups": {
+      "hand": "active/assets/B__walk1_subject1_hand_closeup.png",
+      "foot": "active/assets/B__walk1_subject1_foot_closeup.png"
+    },
+    "selection": "provenance/B__walk1_subject1.json",
+    "full_video": "individual/renders/walk1_subject1/comparison.mp4"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "id": "B__sprint1_subject2",
+  "scope": "B",
+  "clip": "sprint1_subject2",
+  "training_seed": 1,
+  "start_s": 5.1000000000000005,
+  "end_s": 20.1,
+  "duration_s": 15.0,
+  "posthoc_selected": true,
+  "initial_five_seconds_excluded": true,
+  "coordinate_rules": "World positions unchanged; pelvis alignment removes translation only; same opacity for all three colors.",
+  "recording_type": "Separate 30 second nominal visualization, capture seed 11",
+  "sources": [
+    {
+      "method": "Baseline",
+      "training_seed": 1,
+      "source_sha256": "f108b3ff0a0b25bf5e7f5b4a007cf191d7ebd21c921c5141ffb153d0591475cf",
+      "checkpoint_sha256": "50477800ce86e9fdef21a4e4ffcb005f06beb5113cc99874c38e2e93694270cc"
+    },
+    {
+      "method": "FRAP",
+      "training_seed": 1,
+      "source_sha256": "1169f5f6da30c98d8663b05e011a854de0597e437c9d49a5e622668c8bf3d4bf",
+      "checkpoint_sha256": "9d8bc7ab42dc6ec7d74c6beb23348ce4e62d657df7a7bc349b1924a0ae24a878"
+    }
+  ],
+  "original_selection_sha256": "ce5b5b2e8fbf46aa39c1ca3e45c83f51d2cca8bce0b1159c71404488fe2b14e0"
+}
